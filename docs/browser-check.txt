@@ -1,0 +1,9 @@
+Browser verification (Chromium, local in-memory demo)
+PASS: registration and login for two test accounts.
+PASS: protected feed and new posts.
+PASS: like and comment from another account.
+PASS: refresh retains test data and restores session.
+PASS: logout then login again.
+PASS: no horizontal overflow at 390px viewport.
+PASS: no uncaught page errors during this workflow.
+The temporary store is used for this check; MongoDB and cloud hosting were not exercised.

@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> week-4-social-feed@1.0.0 test
+> node --test server/test/*.test.js
+
+▶ Campus Feed API
+  ✔ health check and access control (48.511621ms)
+  ✔ invalid registration is rejected (16.825812ms)
+  ✔ registration creates account without exposing password (822.606028ms)
+  ✔ duplicate emails and wrong passwords are rejected (410.717993ms)
+  ✔ login and session restore work (408.414231ms)
+  ✔ valid post is shared, blank post rejected (5.625939ms)
+  ✔ like is unique per user and can be removed (13.141769ms)
+  ✔ comments retain author and reject invalid input (10.289261ms)
+✔ Campus Feed API (1747.374191ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2037.723139

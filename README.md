@@ -142,7 +142,7 @@ Real-time notifications, image uploads, user profiles and additional moderation 
 
 ## Review update
 
-See `docs/REVIEW.md` for the current verification results. The test suite now includes a temporary real MongoDB instance as well as the original memory-store tests. The original report pages retain the initial test snapshot; the appended review addendum records the later checks.
+See `docs/REVIEW.md` for the current verification results. The test suite now includes a temporary real MongoDB instance as well as the original memory-store tests. The assignment report has been refreshed with the current checks and supplied student details.
 
 Helmet response headers and per-process rate limits were added. Browser login works even if localStorage is blocked. Database readiness is checked by `/api/health`. The app still needs your own MongoDB URI and a hosting account for public deployment. No live deployment was performed.
 
